@@ -21,7 +21,7 @@ Diretório: `/home/user/pulpito`
 - Traduza **o que a King James diz**, frase por frase, sem acrescentar, omitir, resumir, explicar ou interpretar. Nada de paráfrase.
 - Traduza a partir do inglês que você leu. **Não reproduza de memória** traduções portuguesas publicadas (Almeida Revista e Corrigida, Revista e Atualizada, NVI, NVT, King James Atualizada, BKJ 1611 etc.). Semelhanças inevitáveis em frases simples são normais.
 - Nomes de pessoas e lugares na forma tradicional em português: Moisés, Isaías, Jeremias, Jerusalém, Egito, Faraó, João, Tiago, Pedro, Paulo, Timóteo etc.
-- "LORD" (em maiúsculas no inglês) → "SENHOR"; "Lord" → "Senhor"; "God" → "Deus"; "Holy Ghost"/"Holy Spirit" → "Espírito Santo"; "Christ" → "Cristo"; "charity" → "amor"; "the Word" (João 1) → "a Palavra".
+- "LORD" e "Lord" referindo-se a Deus → "Senhor" (com inicial maiúscula, nunca tudo em maiúsculas); "lord" como tratamento a pessoas → "senhor"; "Lord God" → "Senhor Deus"; "God" → "Deus". Só ficam em maiúsculas as inscrições e títulos que a própria KJV imprime assim (ex.: "SANTIDADE AO SENHOR", "O SENHOR JUSTIÇA NOSSA", "REI DOS REIS E SENHOR DOS SENHORES"). "Holy Ghost"/"Holy Spirit" → "Espírito Santo"; "Christ" → "Cristo"; "charity" → "amor"; "the Word" (João 1) → "a Palavra".
 - Pronomes referentes a Deus e a Jesus com inicial minúscula (ele, seu), como é usual em Bíblias em português; "Senhor", "Deus", "Pai", "Filho", "Espírito" com maiúscula.
 - Mantenha a pontuação natural do português. Falas com dois-pontos, sem travessão novo de linha.
 - Medidas e moedas: mantenha o termo bíblico (côvado, siclo, talento, denário).
